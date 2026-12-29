@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LingoFlow</string>
+    <string name="app_subtitle">Instant translation powered by MyMemory</string>
+
+    <!-- Language arrays used by Spinner via ArrayAdapter.createFromResource -->
+    <string-array name="language_names">
+        <item>English</item>
+        <item>Persian (فارسی)</item>
+        <item>Spanish</item>
+        <item>French</item>
+        <item>German</item>
+        <item>Italian</item>
+        <item>Portuguese</item>
+        <item>Russian</item>
+        <item>Arabic</item>
+        <item>Hindi</item>
+        <item>Turkish</item>
+        <item>Japanese</item>
+        <item>Korean</item>
+        <item>Chinese (Simplified)</item>
+        <item>Dutch</item>
+        <item>Polish</item>
+        <item>Swedish</item>
+        <item>Indonesian</item>
+        <item>Vietnamese</item>
+        <item>Thai</item>
+        <item>Greek</item>
+        <item>Ukrainian</item>
+    </string-array>
+
+    <string-array name="language_codes">
+        <item>en</item>
+        <item>fa</item>
+        <item>es</item>
+        <item>fr</item>
+        <item>de</item>
+        <item>it</item>
+        <item>pt</item>
+        <item>ru</item>
+        <item>ar</item>
+        <item>hi</item>
+        <item>tr</item>
+        <item>ja</item>
+        <item>ko</item>
+        <item>zh-CN</item>
+        <item>nl</item>
+        <item>pl</item>
+        <item>sv</item>
+        <item>id</item>
+        <item>vi</item>
+        <item>th</item>
+        <item>el</item>
+        <item>uk</item>
+    </string-array>
+
+    <string name="source_hint">Type or paste text to translate…</string>
+    <string name="translate">Translate</string>
+    <string name="translating">Translating…</string>
+    <string name="recent_translations">Recent translations</string>
+    <string name="clear_all">Clear all</string>
+
+    <string name="confirm_clear_title">Clear history?</string>
+    <string name="confirm_clear_message">Do you want to delete all saved translations?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="history_cleared">History cleared</string>
+
+    <string name="initial_counter">0 / 500</string>
+    <string name="byte_counter">%1$d / %2$d</string>
+
+    <string name="enter_text_prompt">Please enter some text first.</string>
+    <string name="text_too_long">MyMemory supports up to 500 bytes per request.</string>
+    <string name="clipboard_empty">Clipboard is empty.</string>
+    <string name="copied_toast">Copied to clipboard</string>
+    <string name="share_via">Share translation</string>
+    <string name="tts_unavailable">Text-to-speech is not ready yet.</string>
+    <string name="tts_lang_not_supported">Voice not available for this language.</string>
+
+    <string name="cd_swap_languages">Swap languages</string>
+    <string name="cd_speak_source">Listen to source text</string>
+    <string name="cd_speak_result">Listen to translation</string>
+    <string name="cd_paste">Paste text</string>
+    <string name="cd_clear">Clear text</string>
+    <string name="cd_copy">Copy translation</string>
+    <string name="cd_share">Share translation</string>
+    <string name="cd_delete_item">Delete history item</string>
+</resources>

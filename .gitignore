@@ -1,0 +1,28 @@
+# Built files & Gradle cache
+*.apk
+*.aab
+*.dex
+*.class
+build/
+.gradle/
+app/build/
+
+# Local machine paths (contains your SDK path)
+local.properties
+
+# Android Studio / IntelliJ user-specific files
+*.iml
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated keystores & secrets (NEVER upload these!)
+*.jks
+*.keystore
+keystore.properties
+
+# Logs & native build files
+*.log
+captures/
+.externalNativeBuild/
+.cxx/
